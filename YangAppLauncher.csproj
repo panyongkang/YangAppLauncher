@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+	<Version>1.1.0</Version>
+	<AssemblyVersion>1.1.0.0</AssemblyVersion>
+	<FileVersion>1.1.0.0</FileVersion>
+	<ApplicationIcon>sun.ico</ApplicationIcon>
+	<AssemblyName>向阳应用批量启动面板</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="sun.ico" />
+  </ItemGroup>
+
+</Project>
